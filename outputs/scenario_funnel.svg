@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="530" viewBox="0 0 1080 530" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative baseline and campaign funnel</title>
+<desc id="desc">A comparison of transparent hypothetical funnel assumptions. Not Xiaomi historical performance.</desc>
+<rect width="100%" height="100%" fill="#F7F8FA"/>
+<text x="48" y="44" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#151A24">Illustrative campaign funnel</text>
+<text x="48" y="70" font-family="Arial, sans-serif" font-size="14" fill="#667085">Planning assumptions only · replace with actual Seller Center data</text>
+<rect x="735" y="28" width="18" height="18" rx="4" fill="#98A2B3"/>
+<text x="761" y="42" font-family="Arial, sans-serif" font-size="13" fill="#475467">Baseline</text>
+<rect x="848" y="28" width="18" height="18" rx="4" fill="#FF6900"/>
+<text x="874" y="42" font-family="Arial, sans-serif" font-size="13" fill="#475467">Campaign</text>
+<text x="48" y="128" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#303846">Impressions</text>
+<rect x="190" y="96" width="571.4" height="26" rx="6" fill="#98A2B3"/>
+<rect x="190" y="130" width="800.0" height="26" rx="6" fill="#FF6900"/>
+<text x="769.4" y="115" font-family="Arial, sans-serif" font-size="13" fill="#475467">100,000.0</text>
+<text x="998.0" y="149" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#B54708">140,000.0</text>
+<text x="48" y="223" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#303846">Clicks</text>
+<rect x="190" y="191" width="395.6" height="26" rx="6" fill="#98A2B3"/>
+<rect x="190" y="225" width="800.0" height="26" rx="6" fill="#FF6900"/>
+<text x="593.6" y="210" font-family="Arial, sans-serif" font-size="13" fill="#475467">1,800.0</text>
+<text x="998.0" y="244" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#B54708">3,640.0</text>
+<text x="48" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#303846">Add to cart</text>
+<rect x="190" y="286" width="316.5" height="26" rx="6" fill="#98A2B3"/>
+<rect x="190" y="320" width="800.0" height="26" rx="6" fill="#FF6900"/>
+<text x="514.5" y="305" font-family="Arial, sans-serif" font-size="13" fill="#475467">144.0</text>
+<text x="998.0" y="339" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#B54708">364.0</text>
+<text x="48" y="413" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#303846">Orders</text>
+<rect x="190" y="381" width="291.5" height="26" rx="6" fill="#98A2B3"/>
+<rect x="190" y="415" width="800.0" height="26" rx="6" fill="#FF6900"/>
+<text x="489.5" y="400" font-family="Arial, sans-serif" font-size="13" fill="#475467">50.4</text>
+<text x="998.0" y="434" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#B54708">138.3</text>
+<text x="48" y="488" font-family="Arial, sans-serif" font-size="14" fill="#475467">Baseline GMV: S$3,316.32</text>
+<text x="365" y="488" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B54708">Campaign scenario GMV: S$8,686.50</text>
+</svg>

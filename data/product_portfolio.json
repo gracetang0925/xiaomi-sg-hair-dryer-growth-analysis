@@ -1,0 +1,92 @@
+{
+  "collected_on": "2026-07-29",
+  "market": "Singapore",
+  "currency": "SGD",
+  "products": [
+    {
+      "brand": "Xiaomi",
+      "product": "Xiaomi High-speed Ionic Hair Dryer",
+      "model": "GSHGL01LX",
+      "portfolio_role": "campaign_hero",
+      "target_segment": "Busy students and young professionals seeking fast drying without premium-tier pricing",
+      "jobs_to_be_done": [
+        "Dry medium or long hair faster before work or school",
+        "Reduce exposure to uncontrolled high heat",
+        "Reduce static and frizz",
+        "Avoid arm fatigue during daily use"
+      ],
+      "official_claims": {
+        "motor_rpm": 110000,
+        "airflow_mps": 62,
+        "rated_power_w": 1600,
+        "temperature_checks_per_second": 100,
+        "airflow_modes": 8,
+        "net_weight_g": 406,
+        "shoulder_length_dry_time_min": 3
+      },
+      "source_url": "https://www.mi.com/sg/product/xiaomi-high-speed-ionic-hair-dryer/",
+      "spec_source_url": "https://www.mi.com/sg/product/xiaomi-high-speed-ionic-hair-dryer/specs/"
+    },
+    {
+      "brand": "Xiaomi",
+      "product": "Xiaomi Water Ionic Hair Dryer H500",
+      "model": "H500",
+      "portfolio_role": "hair_care_upgrade",
+      "target_segment": "Hair-care shoppers focused on hydration, shine, and frizz",
+      "jobs_to_be_done": [
+        "Dry hair while protecting moisture",
+        "Reduce static and frizz",
+        "Alternate hot and cold air for comfort and styling"
+      ],
+      "official_claims": {
+        "airflow_mps": 20,
+        "hydration_lift_pct": 26.47,
+        "shine_lift_pct": 9.12,
+        "smart_temperature_control": true,
+        "double_water_ion_positioning": true
+      },
+      "source_url": "https://www.mi.com/sg/product/xiaomi-water-ionic-hair-dryer-h500/"
+    },
+    {
+      "brand": "Xiaomi",
+      "product": "Mi Ionic Hair Dryer H300",
+      "model": "H300",
+      "portfolio_role": "mid_range_alternative",
+      "target_segment": "Everyday users seeking compact design and controlled temperature",
+      "jobs_to_be_done": [
+        "Fast everyday drying",
+        "Maintain a comfortable temperature",
+        "Carry a compact dryer for travel"
+      ],
+      "official_claims": {
+        "airflow_mps": 20,
+        "negative_ions": 50000000,
+        "controlled_temperature_c": 57,
+        "casing_length_cm": 9.5
+      },
+      "source_url": "https://www.mi.com/sg/product/mi-ionic-hair-dryer-h300/"
+    },
+    {
+      "brand": "Xiaomi",
+      "product": "Xiaomi Compact Hair Dryer H101",
+      "model": "H101",
+      "portfolio_role": "entry_or_traffic_sku_if_restocked",
+      "target_segment": "Students, gym users, and travellers",
+      "jobs_to_be_done": [
+        "Pack a compact dryer for short trips",
+        "Use a foldable dryer in small living spaces",
+        "Access ionic care at an entry price"
+      ],
+      "official_claims": {
+        "motor_rpm": 20000,
+        "airflow_mps": 15,
+        "negative_ions": 50000000,
+        "foldable": true
+      },
+      "observed_stock_note": "Xiaomi Singapore category page displayed Out of stock at collection time.",
+      "source_url": "https://www.mi.com/sg/product/xiaomi-compact-hair-dryer-h101/",
+      "category_source_url": "https://www.mi.com/sg/product-list/fitness/hair-dryer/"
+    }
+  ]
+}
+

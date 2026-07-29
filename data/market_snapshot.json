@@ -1,0 +1,129 @@
+{
+  "collected_on": "2026-07-29",
+  "market": "Singapore",
+  "currency": "SGD",
+  "scope_note": "Directional public-page sample. Search/store pages are dynamic and mix official, authorised, and other sellers.",
+  "listings": [
+    {
+      "brand": "Xiaomi",
+      "product": "Xiaomi Compact Hair Dryer H101",
+      "seller_type": "mixed_search_results",
+      "observed_price_sgd": 22.9,
+      "rating": 5.0,
+      "units_sold": null,
+      "positioning": "foldable entry/travel",
+      "source_url": "https://shopee.sg/list/Xiaomi/hairdryer"
+    },
+    {
+      "brand": "Xiaomi",
+      "product": "Mi Ionic Hair Dryer H300 UK",
+      "seller_type": "authorised_store",
+      "observed_price_sgd": 39.8,
+      "rating": 4.8,
+      "units_sold": 9,
+      "positioning": "compact daily care",
+      "source_url": "https://shopee.sg/xiaomiflagshipstorewnp"
+    },
+    {
+      "brand": "Xiaomi",
+      "product": "Xiaomi High-speed Ionic Hair Dryer UK",
+      "seller_type": "authorised_store",
+      "observed_price_sgd": 65.8,
+      "rating": 5.0,
+      "units_sold": 11,
+      "positioning": "high-speed value hero",
+      "source_url": "https://shopee.sg/xiaomiflagshipstorewnp"
+    },
+    {
+      "brand": "Xiaomi",
+      "product": "Xiaomi Water Ionic Hair Dryer H500",
+      "seller_type": "mixed_search_results",
+      "observed_price_sgd": 65.9,
+      "rating": 4.9,
+      "units_sold": null,
+      "positioning": "hydration and shine",
+      "source_url": "https://shopee.sg/list/Xiaomi/hairdryer"
+    },
+    {
+      "brand": "Philips",
+      "product": "Philips EssentialCare BHC010",
+      "seller_type": "official_or_search_result",
+      "observed_price_sgd": 28.9,
+      "rating": 4.9,
+      "units_sold": null,
+      "positioning": "entry traditional dryer",
+      "source_url": "https://shopee.sg/list/Philips/Hair%20Dryer"
+    },
+    {
+      "brand": "Philips",
+      "product": "Philips 3000 Series BHD360",
+      "seller_type": "official_store",
+      "observed_price_sgd": 76.9,
+      "rating": 4.9,
+      "units_sold": null,
+      "positioning": "mid-range branded care",
+      "source_url": "https://shopee.sg/list/Philips/Hair%20Dryer"
+    },
+    {
+      "brand": "Laifen",
+      "product": "Laifen SE-Lite High-speed Hair Dryer",
+      "seller_type": "search_result",
+      "observed_price_sgd": 94.4,
+      "rating": 4.9,
+      "units_sold": null,
+      "positioning": "accessible high-speed",
+      "source_url": "https://shopee.sg/search?category=11012301&keyword=hair+dryer&page=1&sortBy=relevancy"
+    },
+    {
+      "brand": "Laifen",
+      "product": "Laifen SE High-speed Hair Dryer",
+      "seller_type": "search_result",
+      "observed_price_sgd": 118.52,
+      "rating": 4.9,
+      "units_sold": null,
+      "positioning": "mid-premium high-speed",
+      "source_url": "https://shopee.sg/search?category=11012301&keyword=hair+dryer&page=1&sortBy=relevancy"
+    },
+    {
+      "brand": "Stryv",
+      "product": "Stryv Professional Hair Dryer",
+      "seller_type": "search_result",
+      "observed_price_sgd": 175.8,
+      "rating": 4.9,
+      "units_sold": null,
+      "positioning": "professional premium",
+      "source_url": "https://shopee.sg/search?category=11012301&keyword=hair+dryer&page=1&sortBy=relevancy"
+    },
+    {
+      "brand": "Dyson",
+      "product": "Dyson Supersonic Travel",
+      "seller_type": "official_store",
+      "observed_price_sgd": 398.9,
+      "rating": 5.0,
+      "units_sold": 817,
+      "positioning": "luxury travel",
+      "source_url": "https://shopee.sg/shop/328875964"
+    },
+    {
+      "brand": "Dyson",
+      "product": "Dyson Supersonic Origin HD08 Lite",
+      "seller_type": "official_store",
+      "observed_price_sgd": 498.9,
+      "rating": 4.9,
+      "units_sold": 7000,
+      "positioning": "luxury high-speed",
+      "source_url": "https://shopee.sg/shop/328875964"
+    },
+    {
+      "brand": "Dyson",
+      "product": "Dyson Supersonic Nural HD16",
+      "seller_type": "official_store",
+      "observed_price_sgd": 628.9,
+      "rating": 4.9,
+      "units_sold": 3000,
+      "positioning": "luxury scalp care",
+      "source_url": "https://shopee.sg/shop/328875964"
+    }
+  ]
+}
+

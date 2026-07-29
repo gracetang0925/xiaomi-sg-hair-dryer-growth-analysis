@@ -1,0 +1,19 @@
+{
+  "disclaimer": "Illustrative planning assumptions only. These values are not Xiaomi historical performance and should be replaced with actual Seller Center data.",
+  "currency": "SGD",
+  "baseline": {
+    "impressions": 100000,
+    "ctr": 0.018,
+    "pdp_to_cart_rate": 0.08,
+    "cart_to_order_rate": 0.35,
+    "average_order_value": 65.8
+  },
+  "campaign_scenario": {
+    "impressions": 140000,
+    "ctr": 0.026,
+    "pdp_to_cart_rate": 0.1,
+    "cart_to_order_rate": 0.38,
+    "average_order_value": 62.8
+  }
+}
+

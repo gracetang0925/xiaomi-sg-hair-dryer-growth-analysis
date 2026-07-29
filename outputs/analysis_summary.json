@@ -1,0 +1,66 @@
+{
+  "generated_from": {
+    "market_snapshot": "2026-07-29",
+    "scenario_disclaimer": "Illustrative planning assumptions only. These values are not Xiaomi historical performance and should be replaced with actual Seller Center data."
+  },
+  "portfolio_product_count": 4,
+  "market_summary": {
+    "listing_count": 12,
+    "brand_count": 5,
+    "brand_summary": {
+      "Dyson": {
+        "listing_count": 3,
+        "min_price_sgd": 398.9,
+        "median_price_sgd": 498.9,
+        "max_price_sgd": 628.9
+      },
+      "Laifen": {
+        "listing_count": 2,
+        "min_price_sgd": 94.4,
+        "median_price_sgd": 106.46,
+        "max_price_sgd": 118.52
+      },
+      "Philips": {
+        "listing_count": 2,
+        "min_price_sgd": 28.9,
+        "median_price_sgd": 52.9,
+        "max_price_sgd": 76.9
+      },
+      "Stryv": {
+        "listing_count": 1,
+        "min_price_sgd": 175.8,
+        "median_price_sgd": 175.8,
+        "max_price_sgd": 175.8
+      },
+      "Xiaomi": {
+        "listing_count": 4,
+        "min_price_sgd": 22.9,
+        "median_price_sgd": 52.8,
+        "max_price_sgd": 65.9
+      }
+    },
+    "price_band_counts": {
+      "Entry (<S$40)": 3,
+      "Value / mid (S$40–99)": 4,
+      "Premium (S$100–249)": 2,
+      "Luxury (S$250+)": 3
+    }
+  },
+  "funnel": {
+    "baseline": {
+      "impressions": 100000,
+      "clicks": 1800.0,
+      "add_to_cart": 144.0,
+      "orders": 50.4,
+      "gmv_sgd": 3316.32
+    },
+    "campaign_scenario": {
+      "impressions": 140000,
+      "clicks": 3640.0,
+      "add_to_cart": 364.0,
+      "orders": 138.3,
+      "gmv_sgd": 8686.5
+    },
+    "gmv_change_pct": 161.9
+  }
+}
