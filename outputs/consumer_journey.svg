@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="575" viewBox="0 0 1420 575" role="img" aria-labelledby="title desc">
+<title id="title">Consumer journey and conversion friction map</title>
+<desc id="desc">Five-stage journey from discovery to retention, pairing one customer friction, one operator response, and one diagnostic KPI at each stage.</desc>
+<rect width="100%" height="100%" fill="#F7F8FA"/>
+<text x="48" y="44" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#151A24">From consumer friction to operating action</text>
+<text x="48" y="70" font-family="Arial, sans-serif" font-size="14" fill="#667085">My question at every stage: what stops the next action, and which lever can I actually control?</text>
+<line x1="292" y1="104" x2="307" y2="104" stroke="#FF6900" stroke-width="3"/>
+<polygon points="307,104 297,98 297,110" fill="#FF6900"/>
+<circle cx="62" cy="104" r="20" fill="#FF6900"/>
+<text x="62" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+<text x="92" y="110" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">DISCOVER</text>
+<rect x="40" y="132" width="252" height="330" rx="16" fill="#FFFFFF" stroke="#D9DEE7"/>
+<text x="58" y="170" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B42318">FRICTION</text>
+<text x="58" y="201" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Too many similar claims</text>
+<line x1="58" y1="227" x2="274" y2="227" stroke="#E4E7EC"/>
+<text x="58" y="264" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#027A48">OPERATOR LEVER</text>
+<text x="58" y="295" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">3-sec use-case hook</text>
+<line x1="58" y1="322" x2="274" y2="322" stroke="#E4E7EC"/>
+<text x="58" y="359" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#175CD3">READOUT</text>
+<text x="58" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">View-through / CTR</text>
+<text x="58" y="432" font-family="Arial, sans-serif" font-size="12" fill="#667085">Use the metric to diagnose,</text>
+<text x="58" y="452" font-family="Arial, sans-serif" font-size="12" fill="#667085">not just report.</text>
+<line x1="564" y1="104" x2="579" y2="104" stroke="#FF6900" stroke-width="3"/>
+<polygon points="579,104 569,98 569,110" fill="#FF6900"/>
+<circle cx="334" cy="104" r="20" fill="#FF6900"/>
+<text x="334" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+<text x="364" y="110" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">COMPARE</text>
+<rect x="312" y="132" width="252" height="330" rx="16" fill="#FFFFFF" stroke="#D9DEE7"/>
+<text x="330" y="170" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B42318">FRICTION</text>
+<text x="330" y="201" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Models feel interchangeable</text>
+<line x1="330" y1="227" x2="546" y2="227" stroke="#E4E7EC"/>
+<text x="330" y="264" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#027A48">OPERATOR LEVER</text>
+<text x="330" y="295" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">4-SKU selector</text>
+<line x1="330" y1="322" x2="546" y2="322" stroke="#E4E7EC"/>
+<text x="330" y="359" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#175CD3">READOUT</text>
+<text x="330" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Product-page CTR</text>
+<text x="330" y="432" font-family="Arial, sans-serif" font-size="12" fill="#667085">Use the metric to diagnose,</text>
+<text x="330" y="452" font-family="Arial, sans-serif" font-size="12" fill="#667085">not just report.</text>
+<line x1="836" y1="104" x2="851" y2="104" stroke="#FF6900" stroke-width="3"/>
+<polygon points="851,104 841,98 841,110" fill="#FF6900"/>
+<circle cx="606" cy="104" r="20" fill="#FF6900"/>
+<text x="606" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+<text x="636" y="110" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">TRUST</text>
+<rect x="584" y="132" width="252" height="330" rx="16" fill="#FFFFFF" stroke="#D9DEE7"/>
+<text x="602" y="170" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B42318">FRICTION</text>
+<text x="602" y="201" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Plug, warranty, seller unclear</text>
+<line x1="602" y1="227" x2="818" y2="227" stroke="#E4E7EC"/>
+<text x="602" y="264" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#027A48">OPERATOR LEVER</text>
+<text x="602" y="295" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Above-fold trust block</text>
+<line x1="602" y1="322" x2="818" y2="322" stroke="#E4E7EC"/>
+<text x="602" y="359" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#175CD3">READOUT</text>
+<text x="602" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Chat / add-to-cart</text>
+<text x="602" y="432" font-family="Arial, sans-serif" font-size="12" fill="#667085">Use the metric to diagnose,</text>
+<text x="602" y="452" font-family="Arial, sans-serif" font-size="12" fill="#667085">not just report.</text>
+<line x1="1108" y1="104" x2="1123" y2="104" stroke="#FF6900" stroke-width="3"/>
+<polygon points="1123,104 1113,98 1113,110" fill="#FF6900"/>
+<circle cx="878" cy="104" r="20" fill="#FF6900"/>
+<text x="878" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+<text x="908" y="110" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">BUY</text>
+<rect x="856" y="132" width="252" height="330" rx="16" fill="#FFFFFF" stroke="#D9DEE7"/>
+<text x="874" y="170" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B42318">FRICTION</text>
+<text x="874" y="201" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Price and voucher friction</text>
+<line x1="874" y1="227" x2="1090" y2="227" stroke="#E4E7EC"/>
+<text x="874" y="264" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#027A48">OPERATOR LEVER</text>
+<text x="874" y="295" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Offer + delivery clarity</text>
+<line x1="874" y1="322" x2="1090" y2="322" stroke="#E4E7EC"/>
+<text x="874" y="359" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#175CD3">READOUT</text>
+<text x="874" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">CVR / orders / GMV</text>
+<text x="874" y="432" font-family="Arial, sans-serif" font-size="12" fill="#667085">Use the metric to diagnose,</text>
+<text x="874" y="452" font-family="Arial, sans-serif" font-size="12" fill="#667085">not just report.</text>
+<circle cx="1150" cy="104" r="20" fill="#FF6900"/>
+<text x="1150" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">5</text>
+<text x="1180" y="110" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">KEEP</text>
+<rect x="1128" y="132" width="252" height="330" rx="16" fill="#FFFFFF" stroke="#D9DEE7"/>
+<text x="1146" y="170" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B42318">FRICTION</text>
+<text x="1146" y="201" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Expectation mismatch</text>
+<line x1="1146" y1="227" x2="1362" y2="227" stroke="#E4E7EC"/>
+<text x="1146" y="264" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#027A48">OPERATOR LEVER</text>
+<text x="1146" y="295" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Onboarding + review loop</text>
+<line x1="1146" y1="322" x2="1362" y2="322" stroke="#E4E7EC"/>
+<text x="1146" y="359" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#175CD3">READOUT</text>
+<text x="1146" y="390" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Returns / rating</text>
+<text x="1146" y="432" font-family="Arial, sans-serif" font-size="12" fill="#667085">Use the metric to diagnose,</text>
+<text x="1146" y="452" font-family="Arial, sans-serif" font-size="12" fill="#667085">not just report.</text>
+<rect x="40" y="493" width="1340" height="46" rx="10" fill="#FFF2E8"/>
+<text x="60" y="521" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A3412">Business value: fewer disconnected tactics; every content, listing, promotion, and service action is tied to a specific conversion barrier.</text>
+</svg>

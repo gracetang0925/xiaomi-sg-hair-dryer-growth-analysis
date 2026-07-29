@@ -16,6 +16,21 @@
 
 ![公开价格带快照](outputs/price_ladder.svg)
 
+## 我的思考路径
+
+我没有先写 Campaign 文案，而是把它当作一个电商经营问题：
+
+1. 先区分公开事实、计算结果和规划假设；
+2. 先判断消费者卡在漏斗的哪一步，再决定做什么内容；
+3. 为每个 SKU 分配一个明确的商业角色，避免平均用力；
+4. 把参数转成消费者使用场景，但不创造新的产品宣称；
+5. 只选择运营团队可以控制的抓手：货品、Listing、内容、达人、促销和服务；
+6. 在上线前就定义测试、诊断指标，以及继续、停止或迭代的标准。
+
+![我的思考闭环](outputs/thinking_loop.svg)
+
+完整的第一人称推理过程见 [reports/thinking_framework.md](reports/thinking_framework.md)。
+
 ## 业务问题
 
 小米如何在新加坡市场：
@@ -31,6 +46,8 @@
 
 样本中的小米商品主要位于 **S$22.90–S$65.90**，Laifen 样本约为 **S$94–119**，Dyson 样本则超过 **S$398**。这为小米建立了清晰机会：面向希望获得高速干发与温控功能、但不愿进入高端价格带的消费者。
 
+![品牌价格区间与中位数](outputs/brand_price_ranges.svg)
+
 ### 2. 产品组合可以按照使用场景重新组织
 
 | 产品 | 主要场景 | 核心证明点 | 建议角色 |
@@ -44,6 +61,8 @@
 
 `旅行入门 → 日常护理 → 高速主推 → 补水升级`
 
+![四款产品角色图](outputs/portfolio_strategy_map.svg)
+
 ### 3. 渠道信任会直接影响转化
 
 公开页面中同时存在 UK、GB、H500/H501、官方/授权/其他卖家及明显的价格差异。即使消费者已经产生购买兴趣，也可能因为插头、保修、型号和发货地不清楚而放弃。
@@ -55,6 +74,8 @@ Listing 首屏建议统一展示：
 - 本地保修或授权状态；
 - 配送与退货说明；
 - 一张简洁的 SKU 选购图。
+
+![消费者旅程与转化阻力](outputs/consumer_journey.svg)
 
 ### 4. 技术参数必须转译为生活场景
 
@@ -87,6 +108,8 @@ Listing 首屏建议统一展示：
 - 中端替代款：H300
 - 引流/便携款：H101，前提是库存恢复
 
+![14 天 Campaign 运营节奏](outputs/campaign_timeline.svg)
+
 完整方案见 [reports/campaign_plan.md](reports/campaign_plan.md)。
 
 ## 数据指标
@@ -106,6 +129,8 @@ flowchart LR
 - 加购高、成交低：检查运费、配送、优惠叠加和结账阻力；
 - 订单增长但退货偏高：检查型号、插头、描述和消费者预期。
 
+![KPI 诊断决策图](outputs/kpi_diagnostic_tree.svg)
+
 ![情景漏斗](outputs/scenario_funnel.svg)
 
 ## 运行方式
@@ -114,7 +139,20 @@ flowchart LR
 python3 src/analyze.py
 ```
 
-脚本会验证数据、计算各品牌价格范围与中位数、生成价格带分析、运行 Campaign 情景模型并重新生成 SVG 图表。
+脚本会验证数据、计算各品牌价格范围与中位数、生成价格带分析、运行 Campaign 情景模型，并重新生成 8 张 SVG 决策图和 JSON 汇总。
+
+## 图表索引
+
+| 图表 | 它回答的问题 |
+|---|---|
+| `price_ladder.svg` | 各样本商品的价格顺序是什么？ |
+| `brand_price_ranges.svg` | 小米与其他品牌的价格区间如何分层？ |
+| `portfolio_strategy_map.svg` | 四个 SKU 分别承担什么商业角色？ |
+| `consumer_journey.svg` | 消费者在哪一步受阻，运营可以做什么？ |
+| `campaign_timeline.svg` | Campaign 上线前、中、后如何执行？ |
+| `kpi_diagnostic_tree.svg` | 指标不好时，下一步该改什么？ |
+| `scenario_funnel.svg` | 假设变化如何传导到订单和 GMV？ |
+| `thinking_loop.svg` | 我的分析和复盘闭环是什么？ |
 
 ## 使用限制
 
@@ -125,4 +163,3 @@ python3 src/analyze.py
 - Campaign 漏斗是透明的规划假设，不是小米历史业绩。
 
 完整数据口径及来源见 [reports/methodology.md](reports/methodology.md)。
-

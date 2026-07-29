@@ -18,6 +18,21 @@ The case combines:
 
 ![Observed price ladder](outputs/price_ladder.svg)
 
+## How I approached the problem
+
+I treated the case as an operating decision rather than a copywriting exercise:
+
+1. separate observed facts, derived values, and planning assumptions;
+2. locate the conversion friction before proposing content;
+3. give each SKU one clear role in the portfolio;
+4. translate specifications into consumer situations without creating new claims;
+5. choose controllable levers across assortment, listing, content, creator, promotion, and service;
+6. define the test, diagnostic KPIs, and repeat/stop/iterate decision before launch.
+
+![My thinking path](outputs/thinking_loop.svg)
+
+The full first-person reasoning is documented in [reports/thinking_framework.md](reports/thinking_framework.md).
+
 ## Business question
 
 How can Xiaomi:
@@ -43,6 +58,8 @@ Observed facts, derived calculations, and planning assumptions are separated thr
 
 The observed Xiaomi listings fall mainly between **S$22.90 and S$65.90**, while the sampled high-speed competitors move from Laifen at about **S$94–119** to Dyson above **S$398**. This suggests a defendable position for shoppers who want high-speed drying and temperature control without entering the premium price tier.
 
+![Observed brand price ranges](outputs/brand_price_ranges.svg)
+
 ### 2. The portfolio has clear use cases, but the decision path can be simpler
 
 | Product | Best-fit job to be done | Hero proof point | Suggested role |
@@ -56,6 +73,8 @@ The current portfolio can be presented as a use-case ladder rather than a specif
 
 `Travel & entry → Everyday care → High-speed hero → Hydration upgrade`
 
+![Portfolio strategy map](outputs/portfolio_strategy_map.svg)
+
 ### 3. Channel trust is part of conversion
 
 The public marketplace snapshot contains mixed labels such as “UK”, “GB”, H500/H501, official/authorised/other sellers, and wide price ranges. A high-intent buyer may still hesitate if plug type, warranty, model identity, shipping origin, or return terms are unclear.
@@ -67,6 +86,8 @@ Recommended trust block above the fold:
 - local warranty/authorised seller status;
 - delivery promise and returns;
 - one concise product-selection guide.
+
+![Consumer journey and conversion friction](outputs/consumer_journey.svg)
 
 ### 4. Technical specifications need a consumer story
 
@@ -119,6 +140,8 @@ The Xiaomi Singapore public category page showed H101 as out of stock at collect
 | Lazada | Campaign reach | Consistent PDP and campaign participation | Product views, CVR |
 | mi.com/sg | Product authority | Complete product facts and model selection | Outbound shop clicks |
 
+![Fourteen-day campaign timeline](outputs/campaign_timeline.svg)
+
 The full execution plan is in [reports/campaign_plan.md](reports/campaign_plan.md).
 
 ## KPI framework
@@ -140,6 +163,8 @@ Decision rules:
 - high add-to-cart + low order conversion → review shipping, delivery time, discount stacking, and checkout friction;
 - healthy orders + high returns → audit product expectation, plug/model clarity, and quality issues.
 
+![KPI diagnostic tree](outputs/kpi_diagnostic_tree.svg)
+
 The scenario model is illustrative rather than predictive. Edit [data/scenario_assumptions.json](data/scenario_assumptions.json) to test alternative inputs.
 
 ![Scenario funnel](outputs/scenario_funnel.svg)
@@ -156,13 +181,20 @@ The scenario model is illustrative rather than predictive. Edit [data/scenario_a
 │   └── scenario_assumptions.json
 ├── outputs
 │   ├── analysis_summary.json
+│   ├── brand_price_ranges.svg
+│   ├── campaign_timeline.svg
+│   ├── consumer_journey.svg
+│   ├── kpi_diagnostic_tree.svg
+│   ├── portfolio_strategy_map.svg
 │   ├── price_ladder.svg
-│   └── scenario_funnel.svg
+│   ├── scenario_funnel.svg
+│   └── thinking_loop.svg
 ├── reports
 │   ├── campaign_plan.md
 │   ├── executive_summary.md
 │   ├── methodology.md
-│   └── resume_blurb.md
+│   ├── resume_blurb.md
+│   └── thinking_framework.md
 └── src
     └── analyze.py
 ```
@@ -181,7 +213,7 @@ The script:
 2. calculates brand price ranges and medians;
 3. groups listings into price bands;
 4. calculates baseline and campaign funnel scenarios;
-5. regenerates the SVG charts and JSON summary.
+5. regenerates eight SVG decision visuals and the JSON summary.
 
 ## Limitations
 
@@ -199,4 +231,3 @@ See [reports/methodology.md](reports/methodology.md) for the full source registe
 ## Author
 
 Grace Tang · Independent e-commerce growth case study for portfolio and recruitment use.
-

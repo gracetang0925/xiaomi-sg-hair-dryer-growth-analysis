@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="550" viewBox="0 0 1280 550" role="img" aria-labelledby="title desc">
+<title id="title">Xiaomi hair-dryer portfolio strategy map</title>
+<desc id="desc">A qualitative use-case ladder assigning four Xiaomi hair dryers distinct traffic, daily-care, campaign-hero, and upgrade roles.</desc>
+<rect width="100%" height="100%" fill="#F7F8FA"/>
+<text x="48" y="44" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#151A24">One portfolio, four different jobs</text>
+<text x="48" y="70" font-family="Arial, sans-serif" font-size="14" fill="#667085">My choice: organise SKUs by consumer decision, not by a long specification list</text>
+<line x1="135" y1="99" x2="1205" y2="99" stroke="#FF6900" stroke-width="3"/>
+<circle cx="185.0" cy="99" r="15" fill="#FF6900"/>
+<text x="185.0" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">01</text>
+<rect x="45" y="120" width="280" height="310" rx="16" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2"/>
+<text x="65" y="158" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B54708">TRAFFIC / PORTABLE</text>
+<text x="65" y="195" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#151A24">H101</text>
+<text x="65" y="232" font-family="Arial, sans-serif" font-size="12" fill="#667085">CONSUMER NEED</text>
+<text x="65" y="258" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Dorm · gym · short trips</text>
+<text x="65" y="298" font-family="Arial, sans-serif" font-size="12" fill="#667085">PROOF TO SHOW</text>
+<text x="65" y="324" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Foldable · 15 m/s</text>
+<line x1="65" y1="350" x2="305" y2="350" stroke="#E4E7EC"/>
+<text x="65" y="381" font-family="Arial, sans-serif" font-size="12" fill="#667085">OPERATING DECISION</text>
+<text x="65" y="407" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B54708">Restock before traffic</text>
+<circle cx="489.0" cy="99" r="15" fill="#FF6900"/>
+<text x="489.0" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">02</text>
+<rect x="349" y="120" width="280" height="310" rx="16" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2"/>
+<text x="369" y="158" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B54708">DAILY CARE</text>
+<text x="369" y="195" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#151A24">H300</text>
+<text x="369" y="232" font-family="Arial, sans-serif" font-size="12" fill="#667085">CONSUMER NEED</text>
+<text x="369" y="258" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Compact everyday drying</text>
+<text x="369" y="298" font-family="Arial, sans-serif" font-size="12" fill="#667085">PROOF TO SHOW</text>
+<text x="369" y="324" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">20 m/s · 57°C control</text>
+<line x1="369" y1="350" x2="609" y2="350" stroke="#E4E7EC"/>
+<text x="369" y="381" font-family="Arial, sans-serif" font-size="12" fill="#667085">OPERATING DECISION</text>
+<text x="369" y="407" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B54708">Clarify exact model</text>
+<circle cx="793.0" cy="99" r="15" fill="#FF6900"/>
+<text x="793.0" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">03</text>
+<rect x="653" y="120" width="280" height="310" rx="16" fill="#FFF2E8" stroke="#FF6900" stroke-width="2"/>
+<text x="673" y="158" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B54708">CAMPAIGN HERO</text>
+<text x="673" y="195" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#151A24">GSHGL01LX</text>
+<text x="673" y="232" font-family="Arial, sans-serif" font-size="12" fill="#667085">CONSUMER NEED</text>
+<text x="673" y="258" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Fast weekday routine</text>
+<text x="673" y="298" font-family="Arial, sans-serif" font-size="12" fill="#667085">PROOF TO SHOW</text>
+<text x="673" y="324" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">62 m/s · ~406 g</text>
+<line x1="673" y1="350" x2="913" y2="350" stroke="#E4E7EC"/>
+<text x="673" y="381" font-family="Arial, sans-serif" font-size="12" fill="#667085">OPERATING DECISION</text>
+<text x="673" y="407" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B54708">Lead with timed proof</text>
+<circle cx="1097.0" cy="99" r="15" fill="#FF6900"/>
+<text x="1097.0" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">04</text>
+<rect x="957" y="120" width="280" height="310" rx="16" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="2"/>
+<text x="977" y="158" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B54708">HAIR-CARE UPGRADE</text>
+<text x="977" y="195" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#151A24">H500</text>
+<text x="977" y="232" font-family="Arial, sans-serif" font-size="12" fill="#667085">CONSUMER NEED</text>
+<text x="977" y="258" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Hydration · shine · frizz</text>
+<text x="977" y="298" font-family="Arial, sans-serif" font-size="12" fill="#667085">PROOF TO SHOW</text>
+<text x="977" y="324" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Water ions · 20 m/s</text>
+<line x1="977" y1="350" x2="1217" y2="350" stroke="#E4E7EC"/>
+<text x="977" y="381" font-family="Arial, sans-serif" font-size="12" fill="#667085">OPERATING DECISION</text>
+<text x="977" y="407" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B54708">Explain care benefit</text>
+<text x="48" y="484" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#303846">Decision logic</text>
+<text x="48" y="511" font-family="Arial, sans-serif" font-size="14" fill="#667085">Acquire with the right entry point → help shoppers self-select → concentrate campaign proof on one hero → offer a meaningful care upgrade.</text>
+</svg>

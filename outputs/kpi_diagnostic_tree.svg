@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="690" viewBox="0 0 1280 690" role="img" aria-labelledby="title desc">
+<title id="title">KPI diagnostic decision tree</title>
+<desc id="desc">A five-stage decision table linking weak funnel signals to likely causes and the next operator action.</desc>
+<rect width="100%" height="100%" fill="#F7F8FA"/>
+<text x="48" y="44" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#151A24">Do not report the funnel—diagnose it</text>
+<text x="48" y="70" font-family="Arial, sans-serif" font-size="14" fill="#667085">My readout converts each weak signal into a cause hypothesis and a controlled next action.</text>
+<text x="55" y="111" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#667085">STAGE</text>
+<text x="275" y="111" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#667085">SIGNAL</text>
+<text x="535" y="111" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#667085">LIKELY FRICTION</text>
+<text x="835" y="111" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#667085">NEXT ACTION</text>
+<rect x="40" y="132" width="1195" height="70" rx="12" fill="#FFFFFF" stroke="#E4E7EC"/>
+<circle cx="74" cy="167" r="15" fill="#FF6900"/>
+<text x="74" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+<text x="98" y="173" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Reach</text>
+<text x="275" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B42318">Impressions low</text>
+<text x="535" y="173" font-family="Arial, sans-serif" font-size="14" fill="#303846">Eligibility / stock / budget</text>
+<text x="835" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#027A48">Restore availability or distribution</text>
+<rect x="40" y="224" width="1195" height="70" rx="12" fill="#FFF2E8" stroke="#E4E7EC"/>
+<circle cx="74" cy="259" r="15" fill="#FF6900"/>
+<text x="74" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+<text x="98" y="265" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Interest</text>
+<text x="275" y="265" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B42318">CTR low</text>
+<text x="535" y="265" font-family="Arial, sans-serif" font-size="14" fill="#303846">Hook / hero image / price cue</text>
+<text x="835" y="265" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#027A48">Test one creative or listing signal</text>
+<rect x="40" y="316" width="1195" height="70" rx="12" fill="#FFF2E8" stroke="#E4E7EC"/>
+<circle cx="74" cy="351" r="15" fill="#FF6900"/>
+<text x="74" y="356" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+<text x="98" y="357" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Consider</text>
+<text x="275" y="357" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B42318">Add-to-cart low</text>
+<text x="535" y="357" font-family="Arial, sans-serif" font-size="14" fill="#303846">Claims / comparison / trust</text>
+<text x="835" y="357" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#027A48">Improve proof and model selection</text>
+<rect x="40" y="408" width="1195" height="70" rx="12" fill="#FFF2E8" stroke="#E4E7EC"/>
+<circle cx="74" cy="443" r="15" fill="#FF6900"/>
+<text x="74" y="448" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+<text x="98" y="449" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Purchase</text>
+<text x="275" y="449" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B42318">Cart-to-order low</text>
+<text x="535" y="449" font-family="Arial, sans-serif" font-size="14" fill="#303846">Offer / shipping / checkout</text>
+<text x="835" y="449" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#027A48">Audit voucher and delivery promise</text>
+<rect x="40" y="500" width="1195" height="70" rx="12" fill="#FFFFFF" stroke="#E4E7EC"/>
+<circle cx="74" cy="535" r="15" fill="#FF6900"/>
+<text x="74" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">5</text>
+<text x="98" y="541" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#303846">Quality</text>
+<text x="275" y="541" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#B42318">Returns high</text>
+<text x="535" y="541" font-family="Arial, sans-serif" font-size="14" fill="#303846">Expectation / plug / model fit</text>
+<text x="835" y="541" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#027A48">Correct content and product setup</text>
+<rect x="40" y="606" width="1195" height="48" rx="10" fill="#EAF2FF"/>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1849A9">Guardrail: GMV growth is not enough—review margin, cancellation, late dispatch, returns, and rating before scaling.</text>
+</svg>
